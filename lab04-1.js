@@ -11,15 +11,15 @@ $(document).ready(function() {
         });
 
         $("#animallist li").eq(0).html(
-            '<img src="images/dog.jpg" width="125">'
+            '<img src="dog.jpg" width="125">'
         );
 
         $("#animallist li").eq(1).html(
-            '<img src="images/cat.jpg" width="125">'
+            '<img src="cat.jpg" width="125">'
         );
 
         $("#animallist").append(
-            '<li><img src="images/mouse.jpg" width="125"></li>'
+            '<li><img src="mouse.jpg" width="125"></li>'
         );
 
         $(this).prop("disabled", true);
